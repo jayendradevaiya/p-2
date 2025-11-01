@@ -1,0 +1,10 @@
+Flask
+Werkzeug
+pandas
+numpy
+scikit-learn
+scipy
+matplotlib
+python-dateutil
+pytz
+assemblyai
